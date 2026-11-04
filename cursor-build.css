@@ -1,0 +1,15 @@
+/* Windows-style collaborative page builder */
+#cursor-build-layer{position:fixed;inset:0;z-index:70;pointer-events:none;overflow:hidden;contain:strict}
+.build-cursor{position:absolute;left:0;top:0;will-change:transform;opacity:0;transition:opacity .25s ease;filter:drop-shadow(0 2px 2px rgba(0,0,0,.55))}
+.build-cursor.is-visible{opacity:1}
+.build-cursor svg{display:block;width:25px;height:31px;overflow:visible}
+.build-cursor .cursor-label{position:absolute;left:19px;top:22px;padding:3px 7px 4px;border-radius:3px;background:var(--cursor-color,#1677e8);color:white;font:600 10px/1.2 "Segoe UI",Arial,sans-serif;white-space:nowrap;box-shadow:0 2px 8px #0005;letter-spacing:.01em}
+.build-cursor.is-clicking{animation:cursor-click .28s ease}
+.build-cursor.is-clicking:after{content:"";position:absolute;left:4px;top:5px;width:22px;height:22px;border:1px solid var(--cursor-color);border-radius:50%;animation:click-ring .45s ease-out forwards}
+@keyframes cursor-click{50%{transform:translate(var(--x,0),var(--y,0)) scale(.88)}}
+@keyframes click-ring{to{transform:scale(1.8);opacity:0}}
+[data-build-target]{transition:opacity .55s ease,filter .55s ease,transform .55s ease}
+[data-build-target].build-pending{opacity:.22;filter:blur(3px);transform:translateY(9px)}
+[data-build-target].build-ready{opacity:1;filter:none;transform:none}
+@media(max-width:700px){.build-cursor svg{width:22px;height:27px}.build-cursor .cursor-label{font-size:9px;left:16px;top:19px}}
+@media(prefers-reduced-motion:reduce){#cursor-build-layer{display:none}[data-build-target], [data-build-target].build-pending{opacity:1;filter:none;transform:none;transition:none}}
