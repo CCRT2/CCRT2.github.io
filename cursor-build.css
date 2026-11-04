@@ -13,3 +13,21 @@
 [data-build-target].build-ready{opacity:1;filter:none;transform:none}
 @media(max-width:700px){.build-cursor svg{width:22px;height:27px}.build-cursor .cursor-label{font-size:9px;left:16px;top:19px}}
 @media(prefers-reduced-motion:reduce){#cursor-build-layer{display:none}[data-build-target], [data-build-target].build-pending{opacity:1;filter:none;transform:none;transition:none}}
+
+/* Compact live build-team status panel */
+.build-hud{position:absolute;right:22px;bottom:22px;width:218px;padding:12px 13px 11px;border:1px solid rgba(148,163,184,.28);border-radius:9px;background:rgba(12,17,24,.92);box-shadow:0 12px 38px #0008;backdrop-filter:blur(14px);color:#e8edf5;font:10px/1.35 "Segoe UI",Arial,sans-serif;letter-spacing:.02em}
+.build-hud-head{display:flex;align-items:center;gap:7px;font-weight:700;letter-spacing:.1em;font-size:9px}
+.build-hud-head b{margin-left:auto;color:#8fc9a4;font-size:8px;letter-spacing:.08em}
+.build-live-dot,.build-member-dot{width:6px;height:6px;border-radius:50%;background:#4ade80;box-shadow:0 0 8px #4ade8080;flex:none}
+.build-hud-crew{display:grid;grid-template-columns:1fr 1fr;gap:7px 10px;margin:11px 0 10px}
+.build-crew-member{display:flex;align-items:center;gap:5px;min-width:0;color:#c7d0dd}
+.build-crew-member .build-member-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.build-crew-member small{margin-left:auto;color:#778397;font-size:7px;letter-spacing:.05em}
+.build-crew-member.is-working small{color:#8fc9ff}
+.build-crew-member.is-working .build-member-dot{animation:build-pulse .8s infinite alternate}
+.build-hud-foot{display:flex;justify-content:space-between;gap:8px;color:#8793a5;font-size:9px}
+.build-count{color:#cbd5e1;font-variant-numeric:tabular-nums}
+.build-progress{height:3px;margin-top:8px;border-radius:4px;background:#273142;overflow:hidden}
+.build-progress i{display:block;width:0;height:100%;background:linear-gradient(90deg,#3987e8,#70d6bd);transition:width .4s ease}
+@keyframes build-pulse{to{opacity:.35;box-shadow:0 0 2px currentColor}}
+@media(max-width:700px){.build-hud{right:10px;bottom:10px;width:184px;padding:9px 10px}.build-hud-crew{gap:6px 8px;margin:8px 0}.build-hud-head{font-size:8px}.build-crew-member small{font-size:6px}}
