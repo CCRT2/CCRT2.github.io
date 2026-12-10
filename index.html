@@ -1,114 +1,115 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Cohen Marley Cox — cybersecurity, AI, software and infrastructure.">
-<meta name="theme-color" content="#050706">
-<title>Cohen Marley Cox — Security, AI & Infrastructure</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="cursor-build.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cohen Marley Cox — cybersecurity, AI, software, and infrastructure.">
+  <meta name="theme-color" content="#f7f8f5">
+  <title>Cohen Marley Cox — Portfolio</title>
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
-<div class="noise"></div>
-<div class="orb orb-a"></div><div class="orb orb-b"></div>
-<header class="site-header">
-  <a class="brand" href="#top"><span class="brand-symbol">CM</span><span>Cohen Marley Cox</span></a>
-  <nav class="nav" aria-label="Primary">
-    <nav class="nav"><a href="about.html">About</a><a href="projects.html">Projects</a><a href="cybersecurity.html">Cybersecurity</a><a href="ai.html">AI & Engineering</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></nav>
-  </nav>
-  <div class="header-actions"><a class="header-cta" href="resume.pdf">Résumé <span>↗</span></a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button></div>
-</header>
-
-<main id="top">
-<section class="hero">
-  <div class="hero-inner">
-    <div class="hero-copy reveal">
-      <div class="status"><span class="status-dot"></span> Building what comes next</div>
-      <p class="kicker">CYBERSECURITY · AI · INFRASTRUCTURE</p>
-      <h1>Systems thinker.<br><em>Security builder.</em></h1>
-      <p class="hero-text">I build software, security systems and infrastructure where the interesting problems live at the intersection of technology and reality.</p>
-      <div class="hero-buttons"><a class="btn btn-primary" href="projects.html">Explore the work <span>↓</span></a><a class="text-link" href="#contact">Let’s talk <span>↗</span></a></div>
+  <header class="site-header">
+    <a class="brand" href="#top">Cohen Marley Cox</a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="resume-link" href="resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">Menu</button>
     </div>
-    <div class="hero-visual reveal">
-      <div class="grid-lines"></div>
-      <div class="command-card">
-        <div class="command-bar"><span><i></i><i></i><i></i></span><small>cohen@builder ~ system</small><b>●</b></div>
-        <div class="command-body">
-          <div class="command-line"><span>$</span> ./focus --current</div>
-          <div class="focus-item"><strong>01</strong><div><b>Cybersecurity</b><small>Defense · Detection · Resilience</small></div></div>
-          <div class="focus-item"><strong>02</strong><div><b>Artificial Intelligence</b><small>Agents · Local models · Automation</small></div></div>
-          <div class="focus-item"><strong>03</strong><div><b>Infrastructure</b><small>Linux · Networks · Systems</small></div></div>
-          <div class="command-line dim"><span>$</span> status --json</div>
-          <div class="status-json">{ "state": <em>"shipping"</em>, "curiosity": <em>true</em> }</div>
+  </header>
+
+  <main id="top">
+    <section class="hero page-width" aria-labelledby="intro-title">
+      <p class="eyebrow">Cybersecurity · AI · Infrastructure</p>
+      <h1 id="intro-title">I build thoughtful tools for complex systems.</h1>
+      <p class="hero-text">I’m Cohen, a curious builder working across cybersecurity, software, AI, and infrastructure. I like understanding how things work—and making them work better.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#work">See selected work <span aria-hidden="true">↓</span></a>
+        <a class="button button-quiet" href="mailto:cohencox25@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="social-links">
+        <a href="https://github.com/CCRT2" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="resume.pdf">Résumé ↗</a>
+      </div>
+    </section>
+
+    <section id="work" class="section page-width" aria-labelledby="work-title">
+      <div class="section-heading">
+        <p class="eyebrow">A few things I’ve explored</p>
+        <h2 id="work-title">Selected work</h2>
+      </div>
+      <div class="work-list">
+        <a class="work-item" href="projects/neo.html">
+          <span class="work-number">01</span>
+          <div><h3>NEO</h3><p>A local AI assistant exploring memory, tools, APIs, and useful automation.</p><span class="work-tags">Python · LLMs · FastAPI</span></div>
+          <span class="work-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="work-item" href="cybersecurity.html">
+          <span class="work-number">02</span>
+          <div><h3>Security infrastructure</h3><p>Security operations spanning monitoring, endpoint visibility, vulnerability management, and response.</p><span class="work-tags">Security · SIEM · EDR</span></div>
+          <span class="work-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="work-item" href="experience.html">
+          <span class="work-number">03</span>
+          <div><h3>Cyber Evolution Initiative</h3><p>Hands-on technology and cybersecurity work focused on turning curiosity into practical skill.</p><span class="work-tags">Community · Education · Security</span></div>
+          <span class="work-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="work-item" href="ai.html">
+          <span class="work-number">04</span>
+          <div><h3>Labs & experiments</h3><p>Linux, networking, hardware, and prototypes for understanding systems from the ground up.</p><span class="work-tags">Linux · Networking · Hardware</span></div>
+          <span class="work-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section" aria-labelledby="about-title">
+      <div class="page-width about-layout">
+        <div class="section-heading">
+          <p class="eyebrow">A little about me</p>
+          <h2 id="about-title">Curious by default.<br>Grounded in the details.</h2>
+        </div>
+        <div class="about-copy">
+          <p>I’m drawn to complicated systems because there’s always another layer underneath. I learn by building, testing ideas safely, and sharing what I find.</p>
+          <p>My interests span defensive security, practical AI, software, and the infrastructure that ties it all together.</p>
+          <a class="inline-link" href="about.html">More about me <span aria-hidden="true">→</span></a>
         </div>
       </div>
-      <div class="floating-badge">01 <span>builder mindset</span></div>
-    </div>
-  </div>
-  <div class="scroll-cue"><span></span> Scroll to explore</div>
-</section>
+    </section>
 
-<section id="work" class="section">
-  <div class="section-top"><div><span class="section-number">01 /</span><p class="kicker">SELECTED WORK</p></div><h2>Things I’ve<br><em>built & explored.</em></h2></div>
-  <div class="work-grid">
-    <article class="work-card work-large">
-      <div class="card-glow"></div><div class="card-head"><span>AI / SOFTWARE</span><span>01</span></div>
-      <div class="card-art neo-art"><div class="neo-core">N</div><div class="orbit orbit-1"></div><div class="orbit orbit-2"></div></div>
-      <div class="card-content"><h3>NEO</h3><p>A local AI assistant exploring memory, tools, APIs and useful automation in a fast, private environment.</p><div class="chips"><span>Python</span><span>LLMs</span><span>FastAPI</span><span>SQLite</span></div></div>
-    </article>
-    <article class="work-card">
-      <div class="card-head"><span>CYBERSECURITY</span><span>02</span></div>
-      <div class="card-art security-art"><span>01</span><span>10</span><span>01</span><span>11</span><span>00</span><span>10</span></div>
-      <div class="card-content"><h3>Security Infrastructure</h3><p>Security operations concepts spanning monitoring, endpoint visibility, vulnerability management and response.</p><div class="chips"><span>MSSP</span><span>SIEM</span><span>EDR/XDR</span></div></div>
-    </article>
-    <article class="work-card">
-      <div class="card-head"><span>COMMUNITY / TECH</span><span>03</span></div>
-      <div class="card-art cei-art"><b>CEI</b><span>CYBER EVOLUTION INITIATIVE</span></div>
-      <div class="card-content"><h3>Cyber Evolution Initiative</h3><p>Hands-on technology and cybersecurity work built around turning curiosity into practical skill.</p><div class="chips"><span>Security</span><span>Education</span><span>Open Source</span></div></div>
-    </article>
-    <article class="work-card">
-      <div class="card-head"><span>SYSTEMS / LABS</span><span>04</span></div>
-      <div class="card-art lab-art"><div class="server s1"></div><div class="server s2"></div><div class="server s3"></div><div class="server s4"></div></div>
-      <div class="card-content"><h3>Labs & Experiments</h3><p>Linux, networking, hardware and prototypes used to understand systems from the ground up.</p><div class="chips"><span>Linux</span><span>Networking</span><span>Hardware</span></div></div></div>
-    </article>
-  </div>
-</section>
+    <section class="section page-width" aria-labelledby="focus-title">
+      <div class="section-heading">
+        <p class="eyebrow">What I work with</p>
+        <h2 id="focus-title">Areas of focus</h2>
+      </div>
+      <ul class="focus-list">
+        <li>Cybersecurity</li>
+        <li>AI & software</li>
+        <li>Infrastructure</li>
+        <li>Linux & networking</li>
+      </ul>
+    </section>
 
-<section id="about" class="section about-section">
-  <div class="section-top"><div><span class="section-number">02 /</span><p class="kicker">ABOUT</p></div><h2>Curious by default.<br><em>Serious about the work.</em></h2></div>
-  <div class="about-layout">
-    <p class="about-statement">I’m drawn to complicated systems because there is always another layer underneath. My work is about finding that layer, understanding it, and building something better.</p>
-    <div class="principles">
-      <div><span>01</span><b>Understand deeply</b><p>Learn how the system actually behaves, not just how the documentation says it should.</p></div>
-      <div><span>02</span><b>Build with intent</b><p>Make tools that solve a real problem and interfaces that respect the person using them.</p></div>
-      <div><span>03</span><b>Keep moving</b><p>Prototype, test, break things safely, learn, and ship the next version.</p></div>
-    </div>
-  </div>
-</section>
+    <section id="contact" class="contact-section">
+      <div class="page-width contact-inner">
+        <p class="eyebrow">Contact</p>
+        <h2>Have an interesting problem?</h2>
+        <p>I’m always glad to talk about a thoughtful project, a tricky system, or a new idea.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="mailto:cohencox25@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="https://github.com/CCRT2" target="_blank" rel="noopener noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<section id="capabilities" class="section capabilities">
-  <div class="section-top"><div><span class="section-number">03 /</span><p class="kicker">CAPABILITIES</p></div><h2>A toolkit built<br><em>for hard problems.</em></h2></div>
-  <div class="cap-grid">
-    <div class="cap"><span>01</span><h3>Security</h3><p>Network security, vulnerability assessment, blue-team operations, monitoring and incident response.</p><div>Defense · Detection · Analysis</div></div>
-    <div class="cap"><span>02</span><h3>AI / Software</h3><p>Python, APIs, local LLMs, automation and full-stack experiments focused on useful outcomes.</p><div>Build · Automate · Iterate</div></div>
-    <div class="cap"><span>03</span><h3>Infrastructure</h3><p>Linux systems, networking, virtualization, databases, containers and the machinery beneath applications.</p><div>Systems · Networks · Linux</div></div>
-  </div>
-</section>
-
-<section id="contact" class="contact-section">
-  <div class="contact-inner">
-    <span class="section-number">04 / CONTACT</span>
-    <h2>Let’s build something<br><em>worth remembering.</em></h2>
-    <p>Have a difficult problem, an ambitious idea, or a project that needs another layer of thinking?</p>
-    <div class="contact-actions"><a class="btn btn-primary" href="mailto:cohencox25@gmail.com">Start a conversation <span>↗</span></a><a class="contact-github" href="https://github.com/CCRT2" target="_blank" rel="noopener">GitHub ↗</a></div>
-  </div>
-</section>
-</main>
-<footer><span>© <span id="year"></span> Cohen Marley Cox</span><span>Security · AI · Infrastructure</span><a href="#top">Back to top ↑</a></footer>
-<script src="cursor-build.js"></script>
-<script src="script.js"></script>
-</body></html>
+  <footer class="page-width">
+    <span>© <span id="year"></span> Cohen Marley Cox</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
