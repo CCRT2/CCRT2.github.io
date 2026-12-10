@@ -1,17 +1,23 @@
 # Cohen Marley Cox Portfolio
 
-A responsive personal portfolio built with semantic HTML, modern CSS and a tiny JavaScript layer.
-
-## Files
-
-- `index.html` — page structure and content
-- `styles.css` — responsive visual system
-- `script.js` — mobile navigation and dynamic year
+A responsive React portfolio built with Vite. Public project descriptions link to their source repositories.
 
 ## Run locally
 
-Open `index.html` in a browser, or serve the folder with any static web server.
+```sh
+npm install
+npm run dev
+```
 
-## Publish with GitHub Pages
+## Build
 
-This repository is structured as a static site and can be served directly by GitHub Pages.
+```sh
+npm run build
+npm run preview
+```
+
+The production site is written to `dist/`.
+
+## Deploy
+
+GitHub Actions builds the Vite app and deploys `dist/` to GitHub Pages whenever changes are pushed to `main`.
