@@ -350,7 +350,11 @@ function App() {
               >
                 GitHub <ArrowIcon />
               </a>
-              <a className="contact-link" href="/resume.pdf">
+              <a
+                className="contact-link"
+                href="/Cohen_Cox_Resume_Updated.pdf"
+                download
+              >
                 Résumé <ArrowIcon />
               </a>
             </div>
